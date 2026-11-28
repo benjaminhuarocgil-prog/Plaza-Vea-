@@ -1,0 +1,9 @@
+# Escenario documento
+
+**EXP-01:** consultas y procesamiento de registros comerciales de Plaza Vea mediante SQL Server y Apache Spark.
+**Calentamiento:** 1 repetición; mediciones: 3; usar *elapsed time*.
+
+Mantener volumen de datos, configuración, filtros, caché y condiciones de ejecución constantes para permitir la comparación entre escenarios.
+No completar resultados sin haber ejecutado las pruebas.
+
+**Criterios orientativos:** igualdad de recuentos entre los datos originales y procesados; cero registros duplicados; ausencia de referencias inválidas; consistencia de los resultados y KPIs bajo los mismos filtros.
